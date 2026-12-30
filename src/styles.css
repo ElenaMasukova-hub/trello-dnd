@@ -1,0 +1,65 @@
+* { box-sizing: border-box; }
+body { font-family: sans-serif; background: #f0f0f0; margin: 0; padding: 20px; }
+
+.board {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.column {
+  background: #e0e0e0;
+  border-radius: 8px;
+  padding: 12px;
+  width: 280px;
+  min-height: 200px;
+}
+
+.column h2 { font-size: 16px; margin: 0 0 12px; }
+
+.cards { min-height: 40px; }
+
+.card {
+  background: white;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 8px;
+  cursor: grab;
+  position: relative;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.card:active { cursor: grabbing; }
+
+.card .delete-btn {
+  position: absolute;
+  top: 4px;
+  right: 8px;
+  display: none;
+  cursor: pointer;
+  color: #888;
+  font-size: 14px;
+}
+
+.card:hover .delete-btn { display: block; }
+
+.add-card {
+  width: 100%;
+  margin-top: 8px;
+  padding: 8px;
+  background: transparent;
+  border: none;
+  color: #666;
+  cursor: pointer;
+  text-align: left;
+  border-radius: 4px;
+}
+
+.add-card:hover { background: #d0d0d0; }
+
+.placeholder {
+  height: 44px;
+  background: rgba(0,0,0,0.1);
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
