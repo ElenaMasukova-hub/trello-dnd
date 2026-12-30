@@ -1,3 +1,4 @@
+import './styles.css';
 const STORAGE_KEY = 'trello-dnd-state';
 
 // Состояние: массив из 3 колонок, каждая колонка — массив карточек (строк)
